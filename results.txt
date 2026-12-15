@@ -1,0 +1,34 @@
+
+=== Random Forest ===
+Accuracy  : 0.8565
+Precision : 0.8895
+Recall    : 0.4123
+F1-Score  : 0.5634
+Confusion Matrix (rows = real, columns = predicted):
+                 Pred Legit   Pred Phishing
+Real Legit       77337        1164
+Real Phishing    13359        9371
+
+=== Logistic Regression ===
+Accuracy  : 0.8391
+Precision : 0.8265
+Recall    : 0.3589
+F1-Score  : 0.5004
+Confusion Matrix (rows = real, columns = predicted):
+                 Pred Legit   Pred Phishing
+Real Legit       76789        1712
+Real Phishing    14573        8157
+
+Feature importance (Random Forest):
+has_suspicious     0.344
+url_length         0.186
+num_dots           0.184
+subdomain_length   0.095
+num_slashes        0.087
+has_ip             0.062
+has_hyphen         0.023
+has_at             0.011
+has_double_slash   0.008
+has_https          0.000
+
+BEST MODEL: Random Forest
