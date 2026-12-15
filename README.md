@@ -101,7 +101,7 @@ Random Forest is better on every score, so it is saved as `model.pkl`. The exact
 
 How to read them: when the model says **Phishing** it is right about 89% of the time (high precision), but it only catches about 41% of all phishing links (low recall). Ten simple URL features cannot see everything about a fake site.
 
-## 7. Limitations (be honest in class!)
+## 7. Limitations 
 
 - Only 10 simple features, so **recall is low** (about 41%): many phishing URLs look normal. Real detectors also use domain age, page content and reputation lists.
 - Most URLs in this dataset have no `http://` / `https://`, so the **HTTPS feature is never used** by the model (its importance is 0). The app still warns when you type `http://`.
@@ -109,10 +109,3 @@ How to read them: when the model says **Phishing** it is right about 89% of the 
 - The reasons come from simple rules in `explain_url()`; the confidence comes from the model. They usually agree, but not always.
 - Words like `login` or `paypal` also appear in real URLs (e.g. `paypal.com/signin`), so a suspicious word alone is not proof.
 
-## 8. 5 lines for your presentation
-
-1. "Phishing is when fake websites steal passwords, and the link itself often gives it away."
-2. "My system turns every URL into 10 simple numbers, such as its length, dots, and whether it has an IP address or an @ symbol."
-3. "I trained on a real Kaggle dataset of about 500,000 URLs and compared Random Forest with Logistic Regression; Random Forest won with 86% accuracy and 89% precision."
-4. "The app doesn't just say Phishing or Legit: it shows a confidence percentage and the reasons in simple English."
-5. "It catches about 4 in 10 phishing links with few false alarms; adding more features, like domain age, would improve it."
